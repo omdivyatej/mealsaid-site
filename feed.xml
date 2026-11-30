@@ -5,7 +5,7 @@
   <link>https://mealsaid.app/blog/</link>
   <description>Notes from building MealSaid, the calorie tracker you talk to.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 28 Oct 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
   <atom:link href="https://mealsaid.app/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Is MyFitnessPal still free in 2026? What is paywalled</title>
@@ -64,8 +64,8 @@
 <tr>
 <td>Nutrition Coach (AI)</td>
 <td>No</td>
-<td>Yes, iOS only</td>
-<td><a href="https://support.myfitnesspal.com/hc/en-us/articles/45212266254221-Introducing-Nutrition-Coach-Your-Nutrition-Assistant">Nutrition Coach</a>, 28 Oct 2026</td>
+<td>Yes</td>
+<td><a href="https://support.myfitnesspal.com/hc/en-us/articles/45212266254221-Introducing-Nutrition-Coach-Your-Nutrition-Assistant">Nutrition Coach</a>, 17 Nov 2026</td>
 </tr>
 <tr>
 <td>No ads</td>
@@ -103,7 +103,7 @@
 <p>Two of those ten are yearly subscriptions at different prices. "MyFitnessPal Yearly Premium" appears twice at $79.99 and once at $49.99, alongside "MyFitnessPal Annual Premium" at $79.99 (<a href="https://apps.apple.com/us/app/myfitnesspal-calorie-counter/id341232718">App Store</a>). Which one you are offered is not something the listing explains.</p>
 <p>Premium+ I could not price from a primary source today. Its help page describes meal planning and grocery lists but gives no figure, and MyFitnessPal's pricing blog post answered every request I made on 28 October 2026 with a Cloudflare challenge. What I can state: Premium+ adds the Meal Planner, and it is sold in six countries, the United States, the United Kingdom, Canada, Ireland, New Zealand and Australia (<a href="https://support.myfitnesspal.com/hc/en-us/articles/34347930588557-Premium">Premium+</a>, 20 September 2026).</p>
 <h2 id="what-is-the-newest-thing-you-need-premium-for">What is the newest thing you need Premium for?</h2>
-<p><strong>Nutrition Coach, the AI assistant MyFitnessPal added in 2026, which has been Premium from the start.</strong> Its help page was edited again on the day I checked, and it says Coach is "available to Premium and Premium+ MyFitnessPal members on iOS", in English, in six countries (<a href="https://support.myfitnesspal.com/hc/en-us/articles/45212266254221-Introducing-Nutrition-Coach-Your-Nutrition-Assistant">Nutrition Coach</a>, 28 October 2026).</p>
+<p><strong>Nutrition Coach, the AI assistant MyFitnessPal added in 2026, which has been Premium from the start.</strong> Its help page now says Coach is "available to Premium and Premium+ MyFitnessPal members", in English, in six countries (<a href="https://support.myfitnesspal.com/hc/en-us/articles/45212266254221-Introducing-Nutrition-Coach-Your-Nutrition-Assistant">Nutrition Coach</a>, 17 November 2026).</p>
 <p>Not everything new lands on the paid side. GLP-1 dose tracking, added for the United States and Canada, names no subscription anywhere on its help page and appears in no tier list (<a href="https://support.myfitnesspal.com/hc/en-us/articles/40936733058445-GLP-1-Support">GLP-1 Support</a>, 24 October 2026).</p>
 <p>The pattern across four years is narrower than the arguments about it. Logging your food stays free. Logging it fast does not.</p>
 <h2 id="is-the-free-tier-enough-for-you">Is the free tier enough for you?</h2>
@@ -114,6 +114,7 @@
 <p>I build MealSaid, which is free with no ads and no in-app purchases, and you log by saying what you ate out loud. It is a much smaller thing than MyFitnessPal: no barcode scanner, no photo logging, no database to browse, iPhone only, iOS 26 and English only. For looking up a packaged food by name, free MyFitnessPal beats it outright.</p>
 <h2 id="how-i-checked-this">How I checked this</h2>
 <p>Checked 28 October 2026. I read each MyFitnessPal help article through the help centre's public API, which also returns the last-updated timestamp printed in the table above, and counted the 33 rows of the Free, Premium and Premium+ comparison by hand (8 free, 21 Premium, 4 Premium+). The ten in-app purchases and the rating count came from the US App Store page for MyFitnessPal, read the same day.</p>
+<p>Re-checked 30 November 2026: MyFitnessPal's Nutrition Coach help page no longer says iOS only, so I removed that restriction. It still says Premium and Premium+, English, six countries.</p>
 <p>Two things I could not verify. MyFitnessPal's pricing blog post is behind a Cloudflare challenge, so the Premium+ price is absent from this post rather than copied from a third party. Help centre pages return 403 to scripted fetches in a browser-less setting, so the links above open fine for you and may look broken to a link checker.</p>
 <p>Corrections to ohmbrock42@gmail.com.</p>]]></content:encoded>
   </item>
