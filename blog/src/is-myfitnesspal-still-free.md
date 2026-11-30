@@ -3,7 +3,7 @@ title: Is MyFitnessPal still free in 2026? What is paywalled
 slug: is-myfitnesspal-still-free
 description: Yes, with ads. Eight of the 33 features in MyFitnessPal's own plan table are free. Barcode, voice, photo and the AI Coach need Premium at $79.99 a year.
 date: 2026-10-28
-updated: 2026-10-28
+updated: 2026-11-30
 author: Om Divyatej
 tags: [myfitnesspal, premium, paywall, free calorie counter, mealsaid]
 image: blog/img/is-myfitnesspal-still-free-1.webp
@@ -13,7 +13,7 @@ takeaways:
   - I counted 33 features in MyFitnessPal's own Free, Premium and Premium+ table on 28 October 2026. Eight are free, 21 need Premium, 4 need Premium+.
   - Every shortcut that saves typing is paid: Barcode Scan, Meal Scan, Voice Logging and the new Nutrition Coach.
   - The US App Store listing shows ten Premium purchases at four prices, and the yearly SKU appears at both $79.99 and $49.99.
-  - Nutrition Coach, added to Premium in 2026, is iOS only, English only and sold in six countries.
+  - Nutrition Coach, added to Premium in 2026, is English only and sold in six countries.
 faq:
   - q: Is MyFitnessPal still free in 2026?
     a: Yes. You can log food and exercise, keep a diary history and sync to Apple Health without paying, and the app shows ads to cover it. Barcode, photo, voice and AI logging need Premium.
@@ -24,7 +24,7 @@ faq:
   - q: Does free MyFitnessPal still sync with Apple Health?
     a: Yes. Linking to partner apps is a free-tier row in MyFitnessPal's own plan table, and food syncs from MyFitnessPal into Apple Health. Caffeine, vitamin A and timestamps do not sync.
   - q: Is MyFitnessPal's new AI Coach free?
-    a: No. MyFitnessPal's help page says Coach is for Premium and Premium+ members on iOS, in English, in six countries. The page was last updated on 28 October 2026.
+    a: No. MyFitnessPal's help page says Coach is for Premium and Premium+ members, in English, in six countries. The page was last updated on 17 November 2026.
 ---
 
 MyFitnessPal is still free in 2026, and a free account still logs your food and pushes the nutrition into Apple Health, with ads. I counted the rows in MyFitnessPal's own plan comparison page today: 8 of 33 listed features sit on the free tier, 21 need Premium, and 4 need Premium+ ([MyFitnessPal support](https://support.myfitnesspal.com/hc/en-us/articles/34889191368077-The-difference-between-Free-Premium-and-Premium)).
@@ -61,7 +61,7 @@ The food database is free as well, and it is still the biggest in the category. 
 | Barcode Scan | No | Yes | [Barcode Scanner](https://support.myfitnesspal.com/hc/en-us/articles/360032624771-How-to-use-the-Barcode-Scanner), 15 Oct 2026 |
 | Meal Scan (photo) | No | Yes | [Premium features](https://support.myfitnesspal.com/hc/en-us/articles/360032625951-MyFitnessPal-Premium-features), 18 Sep 2026 |
 | Voice Logging | No | Yes, English only | [Voice logging](https://support.myfitnesspal.com/hc/en-us/articles/30332897072269-How-to-log-food-with-your-voice), 21 Sep 2026 |
-| Nutrition Coach (AI) | No | Yes, iOS only | [Nutrition Coach](https://support.myfitnesspal.com/hc/en-us/articles/45212266254221-Introducing-Nutrition-Coach-Your-Nutrition-Assistant), 28 Oct 2026 |
+| Nutrition Coach (AI) | No | Yes | [Nutrition Coach](https://support.myfitnesspal.com/hc/en-us/articles/45212266254221-Introducing-Nutrition-Coach-Your-Nutrition-Assistant), 17 Nov 2026 |
 | No ads | No | Yes | [Ad free](https://support.myfitnesspal.com/hc/en-us/articles/360032273152-The-ad-free-experience-with-MyfitnessPal-Premium), 15 Sep 2026 |
 | Apple Health sync | Yes | Yes | [Apple Health](https://support.myfitnesspal.com/hc/en-us/articles/360032271092-Apple-Health-connection-and-syncing), 24 Sep 2026 |
 | Data export | No | Yes | [Plan comparison](https://support.myfitnesspal.com/hc/en-us/articles/34889191368077-The-difference-between-Free-Premium-and-Premium), 26 Oct 2026 |
@@ -85,7 +85,7 @@ Premium+ I could not price from a primary source today. Its help page describes 
 
 ## What is the newest thing you need Premium for?
 
-**Nutrition Coach, the AI assistant MyFitnessPal added in 2026, which has been Premium from the start.** Its help page was edited again on the day I checked, and it says Coach is "available to Premium and Premium+ MyFitnessPal members on iOS", in English, in six countries ([Nutrition Coach](https://support.myfitnesspal.com/hc/en-us/articles/45212266254221-Introducing-Nutrition-Coach-Your-Nutrition-Assistant), 28 October 2026).
+**Nutrition Coach, the AI assistant MyFitnessPal added in 2026, which has been Premium from the start.** Its help page now says Coach is "available to Premium and Premium+ MyFitnessPal members", in English, in six countries ([Nutrition Coach](https://support.myfitnesspal.com/hc/en-us/articles/45212266254221-Introducing-Nutrition-Coach-Your-Nutrition-Assistant), 17 November 2026).
 
 Not everything new lands on the paid side. GLP-1 dose tracking, added for the United States and Canada, names no subscription anywhere on its help page and appears in no tier list ([GLP-1 Support](https://support.myfitnesspal.com/hc/en-us/articles/40936733058445-GLP-1-Support), 24 October 2026).
 
@@ -106,6 +106,8 @@ I build MealSaid, which is free with no ads and no in-app purchases, and you log
 ## How I checked this
 
 Checked 28 October 2026. I read each MyFitnessPal help article through the help centre's public API, which also returns the last-updated timestamp printed in the table above, and counted the 33 rows of the Free, Premium and Premium+ comparison by hand (8 free, 21 Premium, 4 Premium+). The ten in-app purchases and the rating count came from the US App Store page for MyFitnessPal, read the same day.
+
+Re-checked 30 November 2026: MyFitnessPal's Nutrition Coach help page no longer says iOS only, so I removed that restriction. It still says Premium and Premium+, English, six countries.
 
 Two things I could not verify. MyFitnessPal's pricing blog post is behind a Cloudflare challenge, so the Premium+ price is absent from this post rather than copied from a third party. Help centre pages return 403 to scripted fetches in a browser-less setting, so the links above open fine for you and may look broken to a link checker.
 
