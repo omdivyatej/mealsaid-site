@@ -5,7 +5,7 @@
   <link>https://mealsaid.app/blog/</link>
   <description>Notes from building MealSaid, the calorie tracker you talk to.</description>
   <language>en</language>
-  <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
   <atom:link href="https://mealsaid.app/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Is MyFitnessPal still free in 2026? What is paywalled</title>
@@ -1918,7 +1918,7 @@
 <td>Yes, unlimited, barcode included</td>
 <td>Gold $10.99/mo, $59.99/yr</td>
 <td>Search, barcode free; photo and voice are Gold</td>
-<td>Yes, 13 nutrients plus cholesterol</td>
+<td>Yes (nutrient list no longer published on its help page)</td>
 <td>Yes, Gold removes them</td>
 <td><a href="https://cronometer.com/gold/index.html">Gold</a>, <a href="https://cronometer.com/features/free-nutrition-tracking-app.html">Free tier</a></td>
 </tr>
@@ -1999,7 +1999,8 @@
 <p>The estimates come from a language model checked against USDA values, so they are estimates; a weighed plate in Cronometer will be more precise. If you need any of those things, pick from the table above and use MealSaid for the meals you would otherwise skip, since everyone on this list writes to the same Apple Health ledger (<a href="/blog/calorie-apps-apple-health/">who writes and who reads</a>).</p>
 <h2 id="how-i-checked-this">How I checked this</h2>
 <p>Checked 20 October 2026. For each app I opened the US App Store listing and read the in-app purchase list, then opened the company's own pricing or help page and the Apple Health page where one exists. Prices are US dollars as shown that day; several companies say they vary by region and promotion, and I have flagged those.</p>
-<p>MyFitnessPal, Lose It, Cronometer and FatSecret help pages return 403 to scripts, so they were read in Safari. The MacroFactor App Store ID in my earlier notes was wrong and 404s; the live listing is <a href="https://apps.apple.com/us/app/id1553503471">id1553503471</a>. I have not timed or measured accuracy for any of these apps in this post; that is the next two posts. If a price has changed by the time you read this, email ohmbrock42@gmail.com and I will update the table with a new dated row.</p>]]></content:encoded>
+<p>MyFitnessPal, Lose It, Cronometer and FatSecret help pages return 403 to scripts, so they were read in Safari. The MacroFactor App Store ID in my earlier notes was wrong and 404s; the live listing is <a href="https://apps.apple.com/us/app/id1553503471">id1553503471</a>. I have not timed or measured accuracy for any of these apps in this post; that is the next two posts. If a price has changed by the time you read this, email ohmbrock42@gmail.com and I will update the table with a new dated row.</p>
+<p>Re-checked 14 December 2026: Cronometer's Apple Health help page no longer lists "13 nutrients plus cholesterol", so I removed that count from the table.</p>]]></content:encoded>
   </item>
   <item>
     <title>How to log food on iPhone without opening an app (Siri, Lock Screen, widget)</title>
@@ -2326,7 +2327,7 @@
 <tr>
 <td>Cronometer</td>
 <td>Yes</td>
-<td>"13 Different Nutrients" plus dietary cholesterol</td>
+<td>Yes; nutrient list no longer on the page (re-checked 14 Dec 2026)</td>
 <td>No</td>
 <td>Activity, exercise, weight, sleep, biometrics</td>
 <td><a href="https://support.cronometer.com/hc/en-us/articles/360020734212-Apple-Health-Apple-Watch">Cronometer support</a>, updated 18 Oct 2026</td>
@@ -2403,7 +2404,8 @@
 <p>It also requires iOS 26, is English only, has no barcode scanner, and there is no Android version, so Health Connect users are out of luck.</p>
 <h2 id="how-i-checked-this">How I checked this</h2>
 <p>Checked 20 October 2026. For each app I read the current Apple Health page in its own help center or, where none exists, the developer's own App Store description, and recorded the write and read lists and the page's "updated" date where shown. MyFitnessPal, Lose It and Cronometer block scripted fetches of their help centers (they return 403 to anything that is not a browser), so those three were read through the help center's public API and confirmed in Safari.</p>
-<p>Cal AI's FAQ and listing were read the same day and found silent on nutrition writes. MealSaid's row is from our own HealthKit permission list. I did not install every app and inspect Settings &gt; Health &gt; Data Access for this post; that is a follow-up, with screenshots, and if it contradicts a doc I will say so here. Corrections to ohmbrock42@gmail.com.</p>]]></content:encoded>
+<p>Cal AI's FAQ and listing were read the same day and found silent on nutrition writes. MealSaid's row is from our own HealthKit permission list. I did not install every app and inspect Settings &gt; Health &gt; Data Access for this post; that is a follow-up, with screenshots, and if it contradicts a doc I will say so here. Corrections to ohmbrock42@gmail.com.</p>
+<p>Re-checked 14 December 2026: the Cronometer page (edited 16 November 2026) no longer lists "13 Different Nutrients" plus dietary cholesterol, so I replaced that table cell with what the page still says, that Cronometer reads and writes Apple Health data.</p>]]></content:encoded>
   </item>
 </channel>
 </rss>
