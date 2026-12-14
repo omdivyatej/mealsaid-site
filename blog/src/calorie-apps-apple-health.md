@@ -3,7 +3,7 @@ title: Which calorie apps actually write to (and read from) Apple Health
 slug: calorie-apps-apple-health
 description: Nine calorie apps checked against their own docs on 20 October 2026: who writes nutrition to Apple Health, who reads it back, why calories get doubled.
 date: 2026-10-20
-updated: 2026-10-20
+updated: 2026-12-14
 author: Om Divyatej
 tags: [apple health, healthkit, myfitnesspal, lose it, macrofactor, cronometer, mealsaid]
 image: blog/img/calorie-apps-apple-health-1.webp
@@ -63,7 +63,7 @@ Seven of nine write only. Two read. Nobody is a complete two-way mirror.
 | MyFitnessPal | Yes | "Meal summaries and most nutrients"; caffeine and vitamin A excluded; no per-meal timestamps | No | Exercise, weight, sleep | [MFP support](https://support.myfitnesspal.com/hc/en-us/articles/360032271092-Apple-Health-connection-and-syncing), updated 24 Sep 2026 |
 | Lose It | Yes | Food (fields not itemised) | Yes, dietary energy only on free; macros and water with Premium custom goals | Weight, exercise | [Lose It help](https://help.loseit.com/hc/en-us/articles/47773580085140-Using-Apple-Health-With-Lose-It), updated 1 Apr 2026 |
 | MacroFactor | Yes | Calories, macros, supported micros | Yes, calories, macros and micros for the day | Weight, both directions | [MacroFactor help](https://help.macrofactorapp.com/en/articles/102-integrations) |
-| Cronometer | Yes | "13 Different Nutrients" plus dietary cholesterol | No | Activity, exercise, weight, sleep, biometrics | [Cronometer support](https://support.cronometer.com/hc/en-us/articles/360020734212-Apple-Health-Apple-Watch), updated 18 Oct 2026 |
+| Cronometer | Yes | Yes; nutrient list no longer on the page (re-checked 14 Dec 2026) | No | Activity, exercise, weight, sleep, biometrics | [Cronometer support](https://support.cronometer.com/hc/en-us/articles/360020734212-Apple-Health-Apple-Watch), updated 18 Oct 2026 |
 | MyNetDiary | Yes | "up to 38 nutrients", water | No (reads water) | Workouts, steps, weight, blood pressure, glucose, sleep | [MyNetDiary support](https://www.mynetdiary.com/supportArticle.do?articleId=418) |
 | FatSecret | Yes | Foods with "detailed nutritional information" | No | Calories burned, steps | [App Store listing](https://apps.apple.com/us/app/calorie-counter-by-fatsecret/id347184248) |
 | Lifesum | Yes | "Food calories, Food nutrition, Weight, Water intake" | No | Exercise calories, steps, workouts, weight | [Lifesum help](https://help.lifesum.com/en/article/eagtau/), updated 26 Aug 2026 |
@@ -121,3 +121,5 @@ It also requires iOS 26, is English only, has no barcode scanner, and there is n
 Checked 20 October 2026. For each app I read the current Apple Health page in its own help center or, where none exists, the developer's own App Store description, and recorded the write and read lists and the page's "updated" date where shown. MyFitnessPal, Lose It and Cronometer block scripted fetches of their help centers (they return 403 to anything that is not a browser), so those three were read through the help center's public API and confirmed in Safari.
 
 Cal AI's FAQ and listing were read the same day and found silent on nutrition writes. MealSaid's row is from our own HealthKit permission list. I did not install every app and inspect Settings > Health > Data Access for this post; that is a follow-up, with screenshots, and if it contradicts a doc I will say so here. Corrections to ohmbrock42@gmail.com.
+
+Re-checked 14 December 2026: the Cronometer page (edited 16 November 2026) no longer lists "13 Different Nutrients" plus dietary cholesterol, so I replaced that table cell with what the page still says, that Cronometer reads and writes Apple Health data.

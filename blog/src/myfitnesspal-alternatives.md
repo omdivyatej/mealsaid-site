@@ -3,7 +3,7 @@ title: MyFitnessPal alternatives in 2026, checked this month
 slug: myfitnesspal-alternatives
 description: What MyFitnessPal moved behind the paywall, what Premium costs now ($79.99 a year), and seven alternatives compared on price, logging, Apple Health and ads.
 date: 2026-10-20
-updated: 2026-10-20
+updated: 2026-12-14
 author: Om Divyatej
 tags: [myfitnesspal, alternatives, cronometer, lose it, macrofactor, mynetdiary, cal ai, mealsaid]
 image: blog/img/myfitnesspal-alternatives-1.webp
@@ -64,7 +64,7 @@ Both are from MFP's own pricing post ([MFP blog](https://blog.myfitnesspal.com/m
 |---|---|---|---|---|---|---|
 | MyFitnessPal | Yes, search logging, database, Health sync | $19.99/mo, $79.99/yr; Premium+ $99.99/yr | Database search; barcode, photo, voice are Premium | Yes | Yes | [Pricing](https://blog.myfitnesspal.com/myfitnesspal-membership-pricing-tiers/) |
 | Lose It! | Yes, "core calorie logging, barcode scanning, weight tracking" | $79.99/yr list; monthly SKUs $9.99 to $11.99; prices vary with promotions | Search, barcode; photo (Snap It) and AI Voice are Premium | Yes, all iOS users | Yes; one-time ad-removal purchase | [Tiers](https://loseit.zendesk.com/hc/en-us/articles/51906561286804-Lose-It-Membership-Tiers-Pricing), [About](https://loseit.zendesk.com/hc/en-us/articles/54516668028564-About-Lose-It) |
-| Cronometer | Yes, unlimited, barcode included | Gold $10.99/mo, $59.99/yr | Search, barcode free; photo and voice are Gold | Yes, 13 nutrients plus cholesterol | Yes, Gold removes them | [Gold](https://cronometer.com/gold/index.html), [Free tier](https://cronometer.com/features/free-nutrition-tracking-app.html) |
+| Cronometer | Yes, unlimited, barcode included | Gold $10.99/mo, $59.99/yr | Search, barcode free; photo and voice are Gold | Yes (nutrient list no longer published on its help page) | Yes, Gold removes them | [Gold](https://cronometer.com/gold/index.html), [Free tier](https://cronometer.com/features/free-nutrition-tracking-app.html) |
 | MacroFactor | No. 7-day trial | $11.99/mo, $47.99 half year, $71.99/yr | Search, barcode and label scan, AI photo, Describe by typing or speaking | Yes, and reads it back | No ads, ever | [Subscriptions](https://help.macrofactorapp.com/en/articles/393-how-macrofactor-subscriptions-and-bundles-work), [About](https://macrofactor.com/macrofactor/) |
 | MyNetDiary | Yes, barcode, voice, 108 nutrients | Premium $8.99/mo, $59.99/yr; Premium Plus $14.99/mo, $99.99/yr | Search, barcode, voice free; photo Meal Scan is Premium | Yes, "51 data types" | No | [Free tier](https://www.mynetdiary.com/free-calorie-tracker.html) |
 | Cal AI | Photo scanning needs a subscription; 3-day trial | App Store SKUs $29.99 and $19.99 (Unlimited); no public price page | Photo first; barcode; describe by voice or text | Not confirmed by Cal AI's own pages | No evidence either way | [App Store](https://apps.apple.com/us/app/cal-ai-calorie-tracker/id6480417616), [calai.app](https://www.calai.app/) |
@@ -118,3 +118,5 @@ The estimates come from a language model checked against USDA values, so they ar
 Checked 20 October 2026. For each app I opened the US App Store listing and read the in-app purchase list, then opened the company's own pricing or help page and the Apple Health page where one exists. Prices are US dollars as shown that day; several companies say they vary by region and promotion, and I have flagged those.
 
 MyFitnessPal, Lose It, Cronometer and FatSecret help pages return 403 to scripts, so they were read in Safari. The MacroFactor App Store ID in my earlier notes was wrong and 404s; the live listing is [id1553503471](https://apps.apple.com/us/app/id1553503471). I have not timed or measured accuracy for any of these apps in this post; that is the next two posts. If a price has changed by the time you read this, email ohmbrock42@gmail.com and I will update the table with a new dated row.
+
+Re-checked 14 December 2026: Cronometer's Apple Health help page no longer lists "13 nutrients plus cholesterol", so I removed that count from the table.
